@@ -18,18 +18,18 @@ pip install Plyvel
 **NOTE**
 Often MacOSX can't find the leveldb header files. If so try:
 
-`pip install --global-option=build_ext --global-option="-I/usr/local/include" --global-option="-L/usr/local/lib" Plyvel`
+```pip install --global-option=build_ext --global-option="-I/usr/local/include" --global-option="-L/usr/local/lib" Plyvel```
 
 
 ## LevelDB installation: Ubuntu
 
 LevelDB can be installed using aptitude:
 
-`sudo apt-get update
-
+```
+sudo apt-get update
 sudo apt-get install python-leveldb
-
-pip install Plyvel`
+pip install Plyvel
+```
 
 
 ## Krona (optional)
