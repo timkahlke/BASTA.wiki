@@ -12,6 +12,7 @@ BASTA depends on LevelDB and the python wrapper Plyvel as well as a few non-stan
 The easiest way to install BASTA on MacOSX is through homebrew (https://brew.sh/) and pip.
 `
 brew install leveldb
+
 pip install Plyvel
 `
 
@@ -26,7 +27,9 @@ Often MacOSX can't find the leveldb header files. If so try:
 LevelDB can be installed using aptitude:
 
 `sudo apt-get update
+
 sudo apt-get install python-leveldb
+
 pip install Plyvel`
 
 
