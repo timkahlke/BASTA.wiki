@@ -27,3 +27,8 @@ LevelDB can be installed using aptitude:
 `sudo apt-get update
 sudo apt-get install python-leveldb
 pip install Plyvel`
+
+
+## Krona (optional)
+
+BASTA provides a custom script to create Krona plots (https://github.com/marbl/Krona/wiki) from annotation files. To install KronaTools please follow the Krona installation guide.
