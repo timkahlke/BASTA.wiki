@@ -1,7 +1,7 @@
 
 # INSTALLATION
 
-BASTA depends on LevelDB and the python wrapper Plyvel as well as a few non-standard python libraries which can easily installed using pip.
+BASTA depends on LevelDB and the python wrapper Plyvel as well as a few non-standard python libraries which can easily be installed using pip.
 
 ## Required Python Libraries (non levelDB)
 * gzip
