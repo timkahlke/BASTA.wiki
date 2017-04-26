@@ -31,6 +31,9 @@ sudo apt-get install python-leveldb
 pip install Plyvel
 ```
 
+### Why LevelDB ?
+Currently, BASTA uses levelDB (https://github.com/google/leveldb) for storage of NCBI taxonomies and mapping files. The reason is that the otherwise preferred database system SQLite can lead to locking errors when used on infrastructure that mounts hard drives using Network File System (NFS) which is often the case on compute clusters.
+
 
 ## Krona (optional)
 
