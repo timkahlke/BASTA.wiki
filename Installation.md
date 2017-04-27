@@ -40,7 +40,7 @@ BASTA is written in python, i.e., it doesn't have to be compiled. You only need 
 To download BASTA either
 
 * download the latest release (https://github.com/timkahlke/BASTA/releases) and extract the files 
-* use git to clone the directory by typing `git clone https://github.com/timkahlke/BASTA' on the command line
+* use git to clone the directory by typing `git clone https://github.com/timkahlke/BASTA` on the command line
 
 
 ## Krona (optional)
