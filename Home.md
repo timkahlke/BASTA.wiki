@@ -1,6 +1,6 @@
 # BASTA - BAsic Sequence Taxonomy Annotation
 
-BASTA was developed to enable a basic taxonomy annotation based on a _**L**ast **C**ommon **A**ncestor_ algorithm similar to the one implemented in MEGAN. BASTA allows annotation of any kind of sequence or group of sequences, e.g., contigs, protein and gene sequences, reads, contig bins etc based on the NCBI taxonomy and tabular sequence comparison output.
+BASTA is a command-line tool written in python that was developed to enable a basic taxonomy annotation based on a _**L**ast **C**ommon **A**ncestor_ algorithm similar to the one implemented in MEGAN. BASTA allows annotation of any kind of sequence or group of sequences, e.g., contigs, protein and gene sequences, reads, contig bins etc based on the NCBI taxonomy and tabular sequence comparison output. Additionally, BASTA provides utility scripts for taxonomy visualisation using Krona, fasta file filtering and others.
 
 
 ## How does it work ?
