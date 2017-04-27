@@ -1,6 +1,11 @@
 
 
 [BASTA](https://github.com/timkahlke/BASTA/wiki)
+* [Introduction](https://github.com/timkahlke/BASTA/wiki#basta---basic-sequence-taxonomy-annotation)
+* [How does it work?](https://github.com/timkahlke/BASTA/wiki#how-does-it-work-)
+* [Accession numbers vs Gi](https://github.com/timkahlke/BASTA/wiki#accession-vs-gi-numbers)
+* [Supported tools](https://github.com/timkahlke/BASTA/wiki#supported-sequence-comparison-tools)
+* [Supported databases](https://github.com/timkahlke/BASTA/wiki#supported-databases)
 1. [Installation](https://github.com/timkahlke/BASTA/wiki/1.-Installation)
     1. [Required Pytho libraries (non-levelDB)](https://github.com/timkahlke/BASTA/wiki/1.-Installation#required-python-libraries-non-leveldb)
     2. [Installing LevelDB](https://github.com/timkahlke/BASTA/wiki/1.-Installation#leveldb)
