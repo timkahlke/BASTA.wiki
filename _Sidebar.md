@@ -1,6 +1,6 @@
 
 
-[BASTA](https://github.com/timkahlke/BASTA/wiki/BASTA)
+[BASTA](https://github.com/timkahlke/BASTA/wiki)
 1. [Installation](https://github.com/timkahlke/BASTA/wiki/1.-Installation)
     1. [Required Pytho libraries (non-levelDB)](https://github.com/timkahlke/BASTA/wiki/1.-Installation#required-python-libraries-non-leveldb)
     2. [Installing LevelDB](https://github.com/timkahlke/BASTA/wiki/1.-Installation#leveldb)
