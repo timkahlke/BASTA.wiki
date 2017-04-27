@@ -35,6 +35,14 @@ pip install Plyvel
 Currently, BASTA uses levelDB (https://github.com/google/leveldb) for storage of NCBI taxonomies and mapping files. The reason is that the otherwise preferred database system SQLite can lead to locking errors when used on infrastructure that mounts hard drives using Network File System (NFS) which is often the case on compute clusters.
 
 
+# Installing BASTA
+BASTA is written in python, i.e., it doesn't have to be compiled. You only need to download it and are ready to go.
+To download BASTA either
+
+* download the latest release (https://github.com/timkahlke/BASTA/releases) and extract the files 
+* use git to clone the directory by typing `git clone https://github.com/timkahlke/BASTA' on the command line
+
+
 ## Krona (optional)
 
 BASTA provides a custom script to create Krona plots (https://github.com/marbl/Krona/wiki) from annotation files. To install KronaTools please follow the Krona installation guide.
