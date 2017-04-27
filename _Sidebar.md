@@ -1,0 +1,22 @@
+
+
+
+1. [Installation](https://github.com/timkahlke/BASTA/wiki/1.-Installation)
+    1. [Required Pytho libraries (non-levelDB)](https://github.com/timkahlke/BASTA/wiki/1.-Installation#required-python-libraries-non-leveldb)
+    2. [Installing LevelDB](https://github.com/timkahlke/BASTA/wiki/1.-Installation#leveldb)
+    3. [Installing BASTA](https://github.com/timkahlke/BASTA/wiki/1.-Installation#installing-basta)
+    4. [Installing Krona](https://github.com/timkahlke/BASTA/wiki/1.-Installation#krona-optional)
+2. [Initial Setup](https://github.com/timkahlke/BASTA/wiki/2.-Initial-Setup)
+    1. [Download NCBI taxonomy](https://github.com/timkahlke/BASTA/wiki/2.-Initial-Setup#download-and-create-a-ncbi-taxonomy)
+    2. [Download NCBI mapping files](https://github.com/timkahlke/BASTA/wiki/2.-Initial-Setup#download-ncbi-mapping-files)
+        1. [Manually process already downloaded mapping files](https://github.com/timkahlke/BASTA/wiki/2.-Initial-Setup#create-databases-from-already-downloaded-mapping-files)
+3. [BASTA Usage](https://github.com/timkahlke/BASTA/wiki/3.-BASTA-Usage)
+    1. [Running BASTA](https://github.com/timkahlke/BASTA/wiki/3.-BASTA-Usage#running-basta)
+        1. [Case 1: One LCA per sequence](https://github.com/timkahlke/BASTA/wiki/3.-BASTA-Usage#use-case-1-lca-for-each-query-sequence)
+        2. [Case 2: One single LCA](https://github.com/timkahlke/BASTA/wiki/3.-BASTA-Usage#use-case-2-a-single-lca-for-the-input-file)
+        3. [Case 3: One LCA per file](https://github.com/timkahlke/BASTA/wiki/3.-BASTA-Usage#use-case-3-one-lca-per-input-file)
+    2. [Custom Input Formats](https://github.com/timkahlke/BASTA/wiki/3.-BASTA-Usage#input-file-format)
+    3. [LCA algorithms](https://github.com/timkahlke/BASTA/wiki/3.-BASTA-Usage#last-common-ancestor-algorithm)
+    4. [Additional Scripts](https://github.com/timkahlke/BASTA/wiki/3.-BASTA-Usage#additional-scripts)
+        1. [Create Krona plots](https://github.com/timkahlke/BASTA/wiki/3.-BASTA-Usage#basta2kronapy)
+        2. [Filter fasta file](https://github.com/timkahlke/BASTA/wiki/3.-BASTA-Usage#filter_fastapy)
