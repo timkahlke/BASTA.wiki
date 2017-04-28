@@ -10,7 +10,7 @@ Given a sequence comparison file, e.g. a tabular blast output file of query sequ
 In contrast to other tools BASTA uses NCBI accession numbers and not Gi-numbers to determine taxon_ids of each hit sequence. Thus the discontinuation of Gi-numbers as recently announced by the NCBI will not affect BASTA.
 
 ## Supported sequence comparison tools
-Per default BASTA expects tabular sequence comparison files in blast output, i.e., blast _outfmt_ option set to 6. However, BASTA can be easily customised to use any tabular output as long as each hit-line contains values for the query and subject sequence's name, e-value, alignment length and percent identity.
+Per default BASTA expects tabular sequence comparison files in blast output, i.e., blast _outfmt_ option set to 6. However, BASTA can easily be customised to use any tabular output as long as each hit-line contains values for the query and subject sequence's name, e-value, alignment length and percent identity.
 
 ## Supported databases
 As long as the hit or matching sequences' names include an NCBI accession number BASTA will be able to annotate these. BASTA provides functions to download and process mapping files for accession-to-taxonid for all NCBI databases such as protein sequences (e.g. Uniprot accession numbers), nucleotide sequences (e.g. Genbank accession numbers), NCBI's whole genome sequence accession numbers, Protein Database (PDB) accession numbers and others. 
