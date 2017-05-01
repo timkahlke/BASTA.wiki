@@ -24,5 +24,5 @@
         1. [Custom Input Formats](https://github.com/timkahlke/BASTA/wiki/3.-BASTA-Usage#input-file-format)
     3. [LCA algorithms](https://github.com/timkahlke/BASTA/wiki/3.-BASTA-Usage#last-common-ancestor-algorithm)
 4. [Additional Scripts](https://github.com/timkahlke/BASTA/wiki/3.-BASTA-Usage#additional-scripts)
-        1. [Create Krona plots](https://github.com/timkahlke/BASTA/wiki/3.-BASTA-Usage#basta2kronapy)
-        2. [Filter fasta file](https://github.com/timkahlke/BASTA/wiki/3.-BASTA-Usage#filter_fastapy)
+    1. [Create Krona plots](https://github.com/timkahlke/BASTA/wiki/3.-BASTA-Usage#basta2kronapy)
+    2. [Filter fasta file](https://github.com/timkahlke/BASTA/wiki/3.-BASTA-Usage#filter_fastapy)
