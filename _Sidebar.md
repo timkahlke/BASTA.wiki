@@ -20,7 +20,6 @@
         1. [Case 1: One LCA per sequence](https://github.com/timkahlke/BASTA/wiki/3.-BASTA-Usage#use-case-1-lca-for-each-query-sequence)
         2. [Case 2: One single LCA](https://github.com/timkahlke/BASTA/wiki/3.-BASTA-Usage#use-case-2-a-single-lca-for-the-input-file)
         3. [Case 3: One LCA per file](https://github.com/timkahlke/BASTA/wiki/3.-BASTA-Usage#use-case-3-one-lca-per-input-file)
-
 4. [BASTA Input file formats](https://github.com/timkahlke/BASTA/wiki/3.-BASTA-Usage#input-file-format)
     2. [Custom Input Formats](https://github.com/timkahlke/BASTA/wiki/3.-BASTA-Usage#input-file-format)
     3. [LCA algorithms](https://github.com/timkahlke/BASTA/wiki/3.-BASTA-Usage#last-common-ancestor-algorithm)
