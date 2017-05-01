@@ -22,7 +22,7 @@
         3. [Case 3: One LCA per file](https://github.com/timkahlke/BASTA/wiki/3.-BASTA-Usage#use-case-3-one-lca-per-input-file)
 4. [BASTA Input file formats](https://github.com/timkahlke/BASTA/wiki/3.-BASTA-Usage#input-file-format)
     1. [Custom Input Formats](https://github.com/timkahlke/BASTA/wiki/3.-BASTA-Usage#input-file-format)
-5. [BASTA Custom mapping database]()
+5. [BASTA Custom mapping database](https://github.com/timkahlke/BASTA/wiki/3.-BASTA-Usage#custom-mapping-databases)
 6. [LCA algorithms](https://github.com/timkahlke/BASTA/wiki/3.-BASTA-Usage#last-common-ancestor-algorithm)
 7. [Additional Scripts](https://github.com/timkahlke/BASTA/wiki/3.-BASTA-Usage#additional-scripts)
     1. [Create Krona plots](https://github.com/timkahlke/BASTA/wiki/3.-BASTA-Usage#basta2kronapy)
