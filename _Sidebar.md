@@ -27,3 +27,4 @@
 7. [Additional Scripts](https://github.com/timkahlke/BASTA/wiki/3.-BASTA-Usage#additional-scripts)
     1. [Create Krona plots](https://github.com/timkahlke/BASTA/wiki/3.-BASTA-Usage#basta2kronapy)
     2. [Filter fasta file](https://github.com/timkahlke/BASTA/wiki/3.-BASTA-Usage#filter_fastapy)
+    3. [List taxa](https://github.com/timkahlke/BASTA/wiki/3.-BASTA-Usage#list_taxapy)
