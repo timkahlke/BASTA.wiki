@@ -12,8 +12,11 @@
     3. [Installing BASTA](https://github.com/timkahlke/BASTA/wiki/1.-Installation#installing-basta)
     4. [Installing Krona](https://github.com/timkahlke/BASTA/wiki/1.-Installation#krona-optional)
 2. [Initial Setup](https://github.com/timkahlke/BASTA/wiki/2.-Initial-Setup)
-    1. [Download NCBI taxonomy](https://github.com/timkahlke/BASTA/wiki/2.-Initial-Setup#download-and-create-a-ncbi-taxonomy)
-    2. [Download NCBI mapping files](https://github.com/timkahlke/BASTA/wiki/2.-Initial-Setup#download-ncbi-mapping-files)
+    1. [Download NCBI sequence databases](https://github.com/timkahlke/BASTA/wiki/2.-Initial-Setup#1-download-ncbi-sequence-databases)
+
+    2. [Compare your sequences to your database of choice](https://github.com/timkahlke/BASTA/wiki/2.-Initial-Setup#2-compare-your-sequences-to-your-database-of-choice)
+    3. [Download NCBI taxonomy](https://github.com/timkahlke/BASTA/wiki/2.-Initial-Setup#3-download-and-create-a-ncbi-taxonomy)
+    4. [Download NCBI mapping files](https://github.com/timkahlke/BASTA/wiki/2.-Initial-Setup#4-download-ncbi-mapping-files)
         1. [Manually process already downloaded mapping files](https://github.com/timkahlke/BASTA/wiki/2.-Initial-Setup#create-databases-from-already-downloaded-mapping-files)
 3. [BASTA Usage](https://github.com/timkahlke/BASTA/wiki/3.-BASTA-Usage)
     1. [Running BASTA](https://github.com/timkahlke/BASTA/wiki/3.-BASTA-Usage#running-basta)
