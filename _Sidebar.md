@@ -11,9 +11,9 @@
     2. [Installing LevelDB](https://github.com/timkahlke/BASTA/wiki/1.-Installation#leveldb)
     3. [Installing BASTA](https://github.com/timkahlke/BASTA/wiki/1.-Installation#installing-basta)
     4. [Installing Krona](https://github.com/timkahlke/BASTA/wiki/1.-Installation#krona-optional)
+
 2. [Initial Setup](https://github.com/timkahlke/BASTA/wiki/2.-Initial-Setup)
     1. [Download NCBI sequence databases](https://github.com/timkahlke/BASTA/wiki/2.-Initial-Setup#1-download-ncbi-sequence-databases)
-
     2. [Compare your sequences to your database of choice](https://github.com/timkahlke/BASTA/wiki/2.-Initial-Setup#2-compare-your-sequences-to-your-database-of-choice)
     3. [Download NCBI taxonomy](https://github.com/timkahlke/BASTA/wiki/2.-Initial-Setup#3-download-and-create-a-ncbi-taxonomy)
     4. [Download NCBI mapping files](https://github.com/timkahlke/BASTA/wiki/2.-Initial-Setup#4-download-ncbi-mapping-files)
