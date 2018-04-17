@@ -4,7 +4,7 @@ BASTA is a command-line tool written in python that was developed to enable a ba
 
 
 ## How does it work ?
-Given a sequence comparison file, e.g. a tabular blast output file of query sequences, BASTA takes the best X hits (default = 4) of each query sequence and determines the Last Common Ancestor of the hit taxonomies. The definition of _best hit_ can be adjusted using e-value, alignment length and percent identity of each hit. 
+Given a sequence comparison file, e.g. a tabular blast output file of query sequences, BASTA takes the best X hits (default = all) of each query sequence and determines the Last Common Ancestor of the hit taxonomies. The definition of _best hit_ can be adjusted using e-value, alignment length and percent identity of each hit. 
 
 ## Accession vs GI numbers
 In contrast to other tools BASTA uses NCBI accession numbers and not Gi-numbers to determine taxon_ids of each hit sequence. Thus the discontinuation of Gi-numbers as recently announced by the NCBI will not affect BASTA.
